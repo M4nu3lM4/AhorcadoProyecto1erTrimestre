@@ -1,6 +1,6 @@
 package com.dam.ahorcado.data.words
 
-val ComputerWords: Set<String> = setOf(
+val computerWords: Set<String> = setOf(
     "RAM",
     "MotherBoard",
     "Code",
@@ -13,7 +13,7 @@ val ComputerWords: Set<String> = setOf(
     "Desktop",
     "Gigabytes",
     "HTTPS",
-    "Hard disk",
+    "HardDisk",
     "Mainframe",
     "Designers",
     "Windows",

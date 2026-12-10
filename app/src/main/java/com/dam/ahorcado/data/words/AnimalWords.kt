@@ -3,9 +3,9 @@ package com.dam.ahorcado.data.words
 val animalWords: Set<String> = setOf(
     "Dog",
     "Cat",
-    "Leon",
+    "Lion",
     "Tiger",
-    "Elefant",
+    "Elephant",
     "Fox",
     "Bear",
     "Mosquito",

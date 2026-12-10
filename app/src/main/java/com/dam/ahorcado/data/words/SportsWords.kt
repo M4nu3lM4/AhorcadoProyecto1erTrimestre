@@ -1,6 +1,6 @@
 package com.dam.ahorcado.data.words
 
-val SportWords: Set<String> = setOf(
+val sportWords: Set<String> = setOf(
     "Football",
     "BasketBall",
     "Soccer",
@@ -12,13 +12,13 @@ val SportWords: Set<String> = setOf(
     "Tennis",
     "Baseball",
     "Running",
-    "Howkey",
-    "Ice skating",
-    "VoleyBol",
+    "Hockey",
+    "IceSkating",
+    "VoleyBall",
     "Badminton",
     "Karate",
     "Rugby",
-    "Kung fu",
+    "KungFu",
     "Swimming",
     "Padel"
 
