@@ -24,7 +24,7 @@ class GameViewModel : ViewModel() {
     fun startGame(category: Category, difficulty: Difficulty, wordsPerGame: Int) {
         if (started) return
         started = true
-        //Si el juego empezó el comienzo pasa a aser true
+        //Si el juego empezó el comienzo pasa a ser true
         totalWords = wordsPerGame
         maxAttempts = difficulty.intentos
         when (category) {
@@ -64,5 +64,6 @@ class GameViewModel : ViewModel() {
     fun resetGame(){
         started = false
         _uiState.value = GameUiState()
+
     }
 }
