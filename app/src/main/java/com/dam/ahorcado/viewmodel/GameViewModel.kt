@@ -1,6 +1,7 @@
 package com.dam.ahorcado.viewmodel
 
 import androidx.lifecycle.ViewModel
+import com.dam.ahorcado.data.SCORE_INCREASE
 import com.dam.ahorcado.data.model.Category
 import com.dam.ahorcado.data.model.Difficulty
 import com.dam.ahorcado.data.words.animalWords
@@ -43,7 +44,7 @@ class GameViewModel : ViewModel() {
         usedWords.add(word)
         currentWord = word.uppercase()
         _uiState.value = _uiState.value.copy(
-            hiddendWord = hideWord(currentWord,emptyList()),
+            hiddenWord = hideWord(currentWord,emptyList()),
             usedLetters = emptyList(),
             failures = 0
         )
@@ -59,6 +60,82 @@ class GameViewModel : ViewModel() {
             }
         }
         return result.trim()
+    }
+
+    fun tryLetter(letter: Char) {
+        val current = _uiState.value
+        if(current.isGameOver) return
+
+        val l = letter.uppercaseChar()
+        if (current.usedLetters.contains(l)) return
+
+        val letters = current.usedLetters + l
+        var failures = current.failures
+
+        if (!currentWord.contains(l)) {
+            failures++
+        }
+        val hidden = hideWord(currentWord, letters)
+
+        _uiState.value = current.copy(
+            usedLetters = letters,
+            hiddenWord = hidden,
+            failures = failures
+        )
+
+        if (!hidden.contains("_")) {
+            wordFinished(true)
+        } else if (failures >= maxAttempts) {
+            wordFinished(false)
+        }
+
+    }
+
+    private fun wordFinished(guessed: Boolean) {
+        val current = _uiState.value
+        var score = current.score
+        if (guessed) {
+            val remaining = maxAttempts - current.failures
+            score += SCORE_INCREASE + remaining * 5
+        }
+        val played = current.playedWords + PlayedWord(currentWord, guessed)
+
+        if (current.wordNumber >= totalWords) {
+            _uiState.value = current.copy(
+                score = score,
+                playedWords = played,
+                isGameOver = true
+            )
+        } else {
+            _uiState.value = current.copy(
+                score = score,
+                playedWords = played,
+                wordNumber = current.wordNumber + 1
+            )
+            nextWord()
+        }
+    }
+
+    fun useHint() {
+        val current = _uiState.value
+        if (current.isGameOver) return
+        if (current.failures >= maxAttempts - 1) return
+
+        val hintLetter = currentWord.firstOrNull { !current.usedLetters.contains(it) }
+        if (hintLetter == null) return
+
+        val letters = current.usedLetters + hintLetter
+        val hidden = hideWord(currentWord, letters)
+
+        _uiState.value = current.copy(
+            usedLetters = letters,
+            failures = current.failures + 1,
+            hiddenWord = hidden
+        )
+
+        if (!hidden.contains("_")) {
+            wordFinished(true)
+        }
     }
 
     fun resetGame(){

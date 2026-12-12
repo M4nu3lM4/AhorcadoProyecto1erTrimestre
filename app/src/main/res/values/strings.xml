@@ -1,3 +1,15 @@
 <resources>
     <string name="app_name">Ahorcado</string>
+    <string name="home_title">El Ahorcado</string>
+    <string name="home_name_label">Nombre del jugador</string>
+    <string name="home_name_error">Escribe tu nombre</string>
+    <string name="home_category">Categoría</string>
+    <string name="home_difficulty">Dificultad</string>
+    <string name="home_play">Jugar</string>
+    <string name="category_animals">Animales</string>
+    <string name="category_computing">Informática</string>
+    <string name="category_sports">Deportes</string>
+    <string name="difficulty_easy">Fácil</string>
+    <string name="difficulty_normal">Normal</string>
+    <string name="difficulty_hard">Difícil</string>
 </resources>

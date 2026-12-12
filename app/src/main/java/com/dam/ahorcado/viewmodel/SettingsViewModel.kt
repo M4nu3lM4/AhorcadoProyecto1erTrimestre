@@ -1,8 +1,27 @@
 package com.dam.ahorcado.viewmodel
 
+import androidx.lifecycle.ViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 
-class SettingsViewModel {
+class SettingsViewModel : ViewModel() {
+    private val _uiState = MutableStateFlow(SettingsUiState())
+    val uiState: StateFlow<SettingsUiState> = _uiState.asStateFlow()
+
+    fun setDarkTheme(value: Boolean) {
+        _uiState.value = _uiState.value.copy(darkTheme = value)
+    }
+
+    fun setWordsPerGame(value: Int) {
+        _uiState.value = _uiState.value.copy(wordsPerGame = value)
+    }
+
+    fun setHintsEnabled(value: Boolean) {
+        _uiState.value = _uiState.value.copy(hintsEnabled = value)
+    }
+
+    fun setShowCategory(value: Boolean) {
+        _uiState.value = _uiState.value.copy(showCategory = value)
+    }
 }
