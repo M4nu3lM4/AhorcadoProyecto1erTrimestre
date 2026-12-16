@@ -1,7 +1,5 @@
 package com.dam.ahorcado.ui.screens
 
-package com.dam.ahorcado.ui.screens
-
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row

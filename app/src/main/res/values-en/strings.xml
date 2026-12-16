@@ -13,4 +13,19 @@
     <string name="difficulty_easy">Easy</string>
     <string name="difficulty_normal">Normal</string>
     <string name="difficulty_hard">Hard</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_dark_theme">Dark theme</string>
+    <string name="settings_words_per_game">Words per game</string>
+    <string name="settings_hints">Enable hints</string>
+    <string name="settings_show_category">Show category during the game</string>
+    <string name="result_title">Result</string>
+    <string name="result_player">Player: %1$s</string>
+    <string name="result_score">Score: %1$d</string>
+    <string name="result_words_summary">Word summary</string>
+    <string name="result_guessed">Guessed</string>
+    <string name="result_failed">Missed</string>
+    <string name="result_share">Share</string>
+    <string name="result_share_text">%1$s scored %2$d points in Hangman</string>
+    <string name="result_share_title">Share result</string>
+    <string name="result_play_again">Play again</string>
 </resources>
