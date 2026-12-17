@@ -28,4 +28,19 @@
     <string name="result_share_text">%1$s scored %2$d points in Hangman</string>
     <string name="result_share_title">Share result</string>
     <string name="result_play_again">Play again</string>
+    <string name="game_abandon">Quit</string>
+    <string name="game_category">Category: %1$s</string>
+    <string name="game_word_number">Word %1$d</string>
+    <string name="game_score">Score: %1$d</string>
+    <string name="game_attempts_left">Attempts left: %1$d</string>
+    <string name="game_letter_label">Letter</string>
+    <string name="game_try">Try</string>
+    <string name="game_used_letters">Used letters: %1$s</string>
+    <string name="game_hint">Hint</string>
+    <string name="game_hangman_description">Hangman drawing</string>
+    <string name="game_dialog_title">Quit the game?</string>
+    <string name="game_dialog_text">You will lose your progress and return to the start screen.</string>
+    <string name="game_dialog_cancel">Cancel</string>
+    <string name="nav_play">Play</string>
+    <string name="nav_settings">Settings</string>
 </resources>
