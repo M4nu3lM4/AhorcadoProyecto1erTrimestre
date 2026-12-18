@@ -2,7 +2,7 @@
 
 Aplicación Android del juego **El Ahorcado**, desarrollada en **Kotlin** con **Jetpack Compose** y **Material 3**.
 
-Proyecto del 1.er trimestre del módulo **Programación Multimedia y Dispositivos Móviles (PMDMO)**, 2.º CFGS Desarrollo de Aplicaciones Multiplataforma (DAM).
+Proyecto del 1ºer trimestre del módulo **Programación Multimedia y Dispositivos Móviles (PMDMO)**, 2.º CFGS Desarrollo de Aplicaciones Multiplataforma (DAM).
 
 - **Autor:** Manuel Martínez Alcalá
 - **Paquete:** `com.dam.ahorcado`
